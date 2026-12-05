@@ -1,21 +1,63 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BOKI AI · 资料万千，尽调有据</title><meta name="description" content="面向对公融资居间人的 AI 尽调工作台。整合企业资料，交叉核查信息，让每一条判断有据可查。"><link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head><body>
-<a class="skip-link" href="#main">跳到正文</a><header class="site-header"><div class="nav-inner"><a class="brand" href="#home" aria-label="BOKI AI 首页"><span class="brand-icon"><img src="assets/logo.png" alt=""></span>BOKI AI</a><nav aria-label="主导航"><a href="#product">产品体验</a><a href="#scenes">融资场景</a><a href="#workflow">工作流程</a><a href="#faq">常见问题</a></nav><div class="nav-actions"><a class="login-link" href="login.html">登录</a><a class="button small" href="login.html">开始使用</a></div></div></header>
-<main id="main"><section class="hero" id="home"><div class="hero-copy reveal"><p class="hero-kicker">BOKI AI · 对公融资尽调工作台</p><h1>资料万千。<br><span>尽调有据。</span></h1><p class="hero-description">把分散的企业资料，理成清晰的尽调全貌。<br>从第一份材料，到每一条有来源的判断。</p><div class="hero-actions"><a class="button" href="login.html">开始企业预调</a><a class="text-link" href="#product">先体验一个示例</a></div><p class="preview-note">产品交互预览 · 无需上传真实资料</p></div>
-<div class="product-wrap reveal" id="product"><div class="ambient" aria-hidden="true"></div><div class="product-window"><div class="window-bar"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span>BOKI AI / 企业预调</span><span class="demo-tag">演示数据</span></div><div class="product-body"><aside class="demo-sidebar"><span class="mini-brand">企业项目</span><div class="project-selected">云川精密制造</div><span class="sidebar-caption">项目资料</span><div class="file-item"><b class="file-icon">PDF</b><span>2025 年财务报表<small>财务资料 · 已归集</small></span></div><div class="file-item"><b class="file-icon blue">XLS</b><span>年度纳税申报表<small>税务资料 · 已归集</small></span></div><div class="file-item"><b class="file-icon violet">PDF</b><span>主营业务销售合同<small>经营资料 · 已归集</small></span></div><div class="source-count">3 份演示资料 <span>已建立关联</span></div></aside><div class="demo-content"><div class="demo-heading"><div><span class="eyebrow">企业全貌</span><h2>云川精密制造有限公司</h2></div><span class="status-chip">待核实</span></div><div class="demo-tabs" role="tablist" aria-label="示例项目内容"><button role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" data-tab="overview">企业概览</button><button role="tab" id="tab-findings" aria-selected="false" aria-controls="panel-findings" data-tab="findings" tabindex="-1">核查线索 <span>1</span></button><button role="tab" id="tab-followup" aria-selected="false" aria-controls="panel-followup" data-tab="followup" tabindex="-1">补件清单</button></div>
-<div id="panel-overview" class="demo-panel" role="tabpanel" aria-labelledby="tab-overview"><div class="metric-grid"><div><span>年度营业收入</span><strong>2,480<small>万元</small></strong><span class="metric-source">财务报表 · 第 3 页</span></div><div><span>经营年限</span><strong>8<small>年</small></strong><span class="metric-source">企业基本信息</span></div><div><span>待核实线索</span><strong class="amber">1<small>项</small></strong><span class="metric-source">需进一步向企业确认</span></div></div><div class="insight"><span class="insight-icon">!</span><div><b>营收数据存在口径差异</b><p>财报营收与纳税申报金额不一致，建议核实收入确认期间及统计范围。</p><button class="text-link" data-evidence>查看原文依据</button></div></div><div class="demo-bottom"><span>文件事实与待核实线索，分别呈现。</span><span>来源可追溯</span></div></div>
-<div id="panel-findings" class="demo-panel" role="tabpanel" aria-labelledby="tab-findings" hidden><div class="finding-heading"><span class="status-chip">需解释异常</span><h3>同一年度，两种收入口径。</h3><p>发现差异是核实的起点，不是风险定论。</p></div><div class="comparison"><div><span>财报营业收入</span><strong>2,480 万元</strong></div><div><span>纳税申报销售额</span><strong>2,320 万元</strong></div></div><button class="text-link" data-evidence>对照原文与统计期间</button></div>
-<div id="panel-followup" class="demo-panel" role="tabpanel" aria-labelledby="tab-followup" hidden><div class="finding-heading"><span class="eyebrow">建议提问对象 · 财务负责人</span><h3>把差异，变成清晰的下一步。</h3></div><div class="task-row"><span>01</span><div><b>请解释 160 万元的收入差额</b><p>核实是否由含税口径或收入确认期间不同导致。</p></div><span class="task-status">待确认</span></div><div class="task-row"><span>02</span><div><b>补充收入与申报调节说明</b><p>关联对应合同、开票明细与财务记录。</p></div><span class="task-status">待补件</span></div></div>
-</div></div></div><p class="product-caption">试着切换内容，或点击原文依据。以上为虚构企业与演示数据。</p></div></section>
-<section class="statement reveal"><p><span>资料不缺，缺的是关联。</span><br>让报表、流水、合同彼此印证，<br>让每一次追问，都有明确的起点。</p><div class="statement-notes"><span>多源资料归集</span><span>跨文档交叉核查</span><span>原始依据追溯</span></div></section>
-<section class="scenes section-pad" id="scenes"><div class="section-heading reveal"><p class="eyebrow">从业务出发</p><h2>每一种融资需求，<br><span>都有梳理的方向。</span></h2><p>选中熟悉的场景，看看从哪些资料开始。</p></div><div class="scene-stack"><div class="scene-row stack-card"><article class="scene-card scene-0"><span class="eyebrow">流贷参考</span><h3>经营周转</h3><p class="scene-lead">让资金缺口，看得更清楚。</p><p class="scene-description">采购、工资先发生，回款还在路上。</p><div class="scene-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><button class="scene-action" data-scene="0" aria-label="查看经营周转的尽调重点">查看尽调重点<span aria-hidden="true">＋</span></button></article><article class="scene-card scene-1"><span class="eyebrow">供应链 / 订单融资参考</span><h3>订单增长</h3><p class="scene-lead">接住新订单，也理清新投入。</p><p class="scene-description">订单来了，原料、生产与履约需要先行。</p><div class="scene-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><button class="scene-action" data-scene="1" aria-label="查看订单增长的尽调重点">查看尽调重点<span aria-hidden="true">＋</span></button></article></div><div class="scene-row stack-card"><article class="scene-card scene-2"><span class="eyebrow">项目贷参考</span><h3>扩产建设</h3><p class="scene-lead">长周期投入，需要完整的计划。</p><p class="scene-description">购置设备、建设场地，或启动新项目。</p><div class="scene-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><button class="scene-action" data-scene="2" aria-label="查看扩产建设的尽调重点">查看尽调重点<span aria-hidden="true">＋</span></button></article><article class="scene-card scene-3"><span class="eyebrow">续贷 / 调整参考</span><h3>贷款到期</h3><p class="scene-lead">重要的时间点，一个不漏。</p><p class="scene-description">存量贷款临近到期，需要提前做好安排。</p><div class="scene-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><button class="scene-action" data-scene="3" aria-label="查看贷款到期的尽调重点">查看尽调重点<span aria-hidden="true">＋</span></button></article></div><div class="scene-row stack-card"><article class="scene-card scene-4"><span class="eyebrow">存量优化参考</span><h3>融资优化</h3><p class="scene-lead">成本与期限，放在一起看。</p><p class="scene-description">希望改善利率、期限或担保条件。</p><div class="scene-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><button class="scene-action" data-scene="4" aria-label="查看融资优化的尽调重点">查看尽调重点<span aria-hidden="true">＋</span></button></article><article class="scene-card scene-5"><span class="eyebrow">增信梳理参考</span><h3>增信梳理</h3><p class="scene-lead">找到支撑需求的真实依据。</p><p class="scene-description">有融资需求，但抵押或担保条件有限。</p><div class="scene-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><button class="scene-action" data-scene="5" aria-label="查看增信梳理的尽调重点">查看尽调重点<span aria-hidden="true">＋</span></button></article></div></div></section>
-<section class="workflow section-pad" id="workflow"><div class="section-heading reveal"><p class="eyebrow">让工作连续发生</p><h2>四步，把资料<br><span>变成对接的底气。</span></h2><p>不止发现问题，更把下一步安排清楚。</p></div><div class="workflow-stack">
-<article class="workflow-card stack-card"><div class="flow-copy"><span class="step-label">01 / 归集资料</span><h3>从散落各处，<br>到井然有序。</h3><p>执照、财报、流水与合同，按主体、期间和类型整理。已有材料、缺失项目和文件版本，一眼就能看清。</p><span class="flow-outcome">得到一份可持续更新的资料底稿</span></div><div class="flow-visual organize"><div class="document-fan" aria-hidden="true"><div class="paper paper-one"><span>财务报表</span><i></i><i></i><i></i><b>2025</b></div><div class="paper paper-two"><span>销售合同</span><i></i><i></i><i></i><b>合同资料</b></div><div class="paper paper-three"><span>银行流水</span><i></i><i></i><i></i><b>经营记录</b></div></div><div class="organized-chip">资料已按主体与期间归集</div></div></article>
-<article class="workflow-card stack-card"><div class="flow-copy"><span class="step-label">02 / 建立全貌</span><h3>看到全貌。<br>也看得到来处。</h3><p>经营、财务、负债与资产信息，在同一个项目里串联。区分文件事实、企业解释与个人判断，让依据始终清楚。</p><span class="flow-outcome">得到一张有来源的企业全貌图</span></div><div class="flow-visual provenance"><div class="source-sheet"><span class="eyebrow">经营情况 / 文件事实</span><h4>年度营业收入</h4><strong>2,480<span>万元</span></strong><div class="source-link"><span>财务报表.pdf</span><b>第 3 页</b></div><div class="evidence-excerpt">营业收入 <mark>24,800,000.00</mark></div><span class="example-label">演示数据</span></div></div></article>
-<article class="workflow-card stack-card dark-flow"><div class="flow-copy"><span class="step-label">03 / 交叉核查</span><h3>细微的差异，<br>值得提前看见。</h3><p>对照财报、纳税、流水与合同，标记信息缺失和口径差异。把不确定性明确留下，交给下一轮核实。</p><span class="flow-outcome">得到带依据的待核实线索</span></div><div class="flow-visual verify"><div class="compare-sheet"><div><span>财报营收</span><strong>2,480 <small>万元</small></strong><div class="bar"><i></i></div></div><div><span>申报销售额</span><strong>2,320 <small>万元</small></strong><div class="bar alternate"><i></i></div></div><p><span class="signal"></span>口径差异 · 需企业进一步解释</p><span class="example-label">演示数据，不构成审批结论</span></div></div></article>
-<article class="workflow-card stack-card"><div class="flow-copy"><span class="step-label">04 / 追问与复用</span><h3>每一个疑问，<br>都有下一步。</h3><p>将线索转成企业追问与补件任务，跟进处理状态。材料补齐后更新信息，把尽调成果沉淀为可复用的对接摘要。</p><span class="flow-outcome">得到可跟进、可交接的工作清单</span></div><div class="flow-visual follow"><div class="follow-sheet"><div class="follow-heading"><span>企业追问与补件</span><span>2 项待跟进</span></div><div class="check-task"><i></i><div><b>说明营收统计口径</b><p>财务负责人 · 待解释</p></div></div><div class="check-task"><i></i><div><b>补充收入调节明细</b><p>财务负责人 · 待补件</p></div></div><div class="attached-source">每一项任务，都带着它的依据。</div></div></div></article>
-</div></section>
-<section class="boundaries reveal"><p class="eyebrow">专业，也需要清晰的边界</p><h2>辅助判断。<br><span>不替你下结论。</span></h2><p>风险线索，是需要进一步核实的方向。<br>BOKI AI 不代表银行，不参与审批，也不承诺融资结果。</p><a class="text-link" href="#faq">了解平台的能力与边界</a></section>
-<section class="faq section-pad" id="faq"><div class="section-heading reveal"><p class="eyebrow">你可能还想知道</p><h2>开始前，<br><span>把疑问说清楚。</span></h2></div><div class="faq-list">
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BOKI AI，面向对公融资居间人的尽调工作台。归集多源资料、交叉核查信息，追溯风险线索，跟进企业补件。">
+  <meta name="theme-color" content="#f5f7fa"><title>BOKI AI · 让对公尽调有据可查</title>
+  <link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到正文</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="BOKI AI 首页"><span class="brand-icon"><img src="assets/logo.png" alt="" width="48" height="48"></span><span>BOKI AI</span></a>
+    <nav aria-label="主导航"><a href="#scenes">融资场景</a><a href="#workflow">工作流程</a><a href="#faq">常见问题</a></nav>
+    <div class="header-actions"><button class="text-button" data-dialog="login">登录</button><button class="button small" data-dialog="start">立即开始</button></div>
+  </header>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <h1>把分散的企业资料<br>理成有据可查的尽调全貌</h1>
+        <p>面向对公融资居间人的尽调工作台。<br>归集多源资料、交叉核查信息，追溯风险线索，跟进企业补件。</p>
+        <button class="button" data-dialog="start">免费开始使用</button>
+      </div>
+      <div class="hero-preview reveal" role="img" aria-label="产品界面预览占位，待补充实际产品演示"><div class="preview-rail" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="preview-graphic" aria-hidden="true"><i class="graphic-title"></i><i class="graphic-metric"></i><i class="graphic-metric"></i><i class="graphic-metric"></i><div class="graphic-evidence"><i></i><i></i><i></i></div></div></div>
+    </section>
+    <section class="stack-section scenes" id="scenes" aria-labelledby="scenes-title">
+      <div class="stack-pin">
+        <div class="section-heading reveal"><h2 id="scenes-title">企业面临哪种融资场景</h2><p>从业务场景出发，明确该收哪些资料、重点核实什么。</p></div>
+        <div class="stack-stage scene-stage">
+          <div class="stack-layer scene-row">
+            <article class="scene-card"><span class="tag"><span class="scene-number">01</span>流贷参考</span><h3>日常经营周转</h3><p>采购、工资等支出先发生，销售回款尚未到账。</p><div class="focus"><span>梳理重点</span><p>理清资金缺口、用款节点与还款来源依据。</p></div></article>
+            <article class="scene-card"><span class="tag"><span class="scene-number">02</span>供应链 / 订单融资参考</span><h3>订单增长与备货</h3><p>接到新订单，需要提前投入原料、生产或履约资金。</p><div class="focus"><span>梳理重点</span><p>串联订单、合同与回款依据，形成资金需求说明。</p></div></article>
+          </div>
+          <div class="stack-layer scene-row">
+            <article class="scene-card"><span class="tag"><span class="scene-number">03</span>项目贷参考</span><h3>扩产与项目建设</h3><p>购买设备、建设场地，或投入周期较长的新项目。</p><div class="focus"><span>梳理重点</span><p>整合投资计划、资金用途、项目进展与偿债安排。</p></div></article>
+            <article class="scene-card"><span class="tag"><span class="scene-number">04</span>续贷 / 调整参考</span><h3>存量贷款到期</h3><p>已有贷款临近到期，需要及时续贷或重新安排。</p><div class="focus"><span>梳理重点</span><p>梳理负债、到期节点与可用还款资金，避免遗漏。</p></div></article>
+          </div>
+          <div class="stack-layer scene-row">
+            <article class="scene-card"><span class="tag"><span class="scene-number">05</span>项目贷参考</span><h3>调整融资成本与期限</h3><p>希望改善现有借款的利率成本、期限或担保条件。</p><div class="focus"><span>梳理重点</span><p>对比存量融资安排，梳理经营、财务与担保支撑。</p></div></article>
+            <article class="scene-card"><span class="tag"><span class="scene-number">06</span>增信梳理参考</span><h3>抵押或担保条件不足</h3><p>有真实融资需求，但可提供的抵押或担保条件有限。</p><div class="focus"><span>梳理重点</span><p>理清资产权属与经营证明，减少不适合路径的试错。</p></div></article>
+          </div>
+        </div>
+        <div class="stack-progress" aria-hidden="true"><span></span><span></span><span></span></div>
+      </div>
+    </section>
+    <section class="stack-section workflow" id="workflow" aria-labelledby="workflow-title">
+      <div class="stack-pin">
+        <div class="section-heading reveal"><h2 id="workflow-title">从资料归集到银企对接<br>让尽调形成有据可查的闭环</h2><p>归集资料 、 建立全貌 、 交叉核查 、追问与复用</p></div>
+        <div class="stack-stage workflow-stage">
+          <article class="stack-layer workflow-card"><div class="step-copy"><span class="step-number">01</span><div><p class="step-label">归集资料</p><h3>零散材料，整理成有序底稿。</h3><p>归集营业执照、财报、纳税、流水、合同、征信及关联企业资料。按主体、期间与类型分类，看清缺失项和文件版本。</p></div></div><div class="visual-placeholder" role="img" aria-label="资料归集功能演示占位"><div aria-hidden="true" style="display:contents"><div class="visual-paper"><i></i><i></i><i></i></div><div class="visual-paper"><i></i><i></i><i></i></div><div class="visual-paper"><i></i><i></i><i></i></div></div></div></article>
+          <article class="stack-layer workflow-card"><div class="step-copy"><span class="step-number">02</span><div><p class="step-label">建立全貌</p><h3>串联企业信息，每条都有来源。</h3><p>整合主体、经营、财务、负债与资产信息。区分文件事实、企业解释和个人判断，回到原文件具体位置核实依据。</p></div></div><div class="visual-placeholder" role="img" aria-label="企业全貌功能演示占位"><div aria-hidden="true" style="display:contents"><div class="visual-sheet"><i></i><i></i><i></i><i></i></div></div></div></article>
+          <article class="stack-layer workflow-card"><div class="step-copy"><span class="step-number">03</span><div><p class="step-label">交叉核查</p><h3>提前发现差异，明确核实方向。</h3><p>对照财报、纳税、流水、合同、对外负债与关联关系，标记信息缺失和口径差异，减少漏看与重复核对。</p></div></div><div class="visual-placeholder" role="img" aria-label="交叉核查功能演示占位"><div aria-hidden="true" style="display:contents"><div class="visual-bars"><i></i><i></i><i></i><i></i></div></div></div></article>
+          <article class="stack-layer workflow-card"><div class="step-copy"><span class="step-number">04</span><div><p class="step-label">追问与复用</p><h3>把疑问变成可跟进的任务。</h3><p>生成带依据的追问与补件清单，跟进责任人与处理状态；补件后更新判断，沉淀可按银行关注点复用的对接摘要。</p></div></div><div class="visual-placeholder" role="img" aria-label="追问与复用功能演示占位"><div aria-hidden="true" style="display:contents"><div class="visual-tasks"><i></i><i></i><i></i></div></div></div></article>
+        </div>
+        <div class="stack-progress" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      </div>
+    </section>
+    <section class="faq" id="faq">
+      <div class="section-heading reveal"><h2>开始之前，你可能还想知道</h2><p>了解平台能做什么、如何开始，以及需要明确的业务与资料使用边界。</p></div>
+      <div class="faq-list reveal">
         <details open><summary>BOKI AI 能帮我完成哪些工作？<span class="toggle" aria-hidden="true"></span></summary><p>整合分散的企业资料，建立带来源的企业全貌，开展跨资料交叉核查；把待核实线索转成企业追问与补件任务，并沉淀可复用的银企对接摘要。</p></details>
         <details><summary>如何开始一个企业融资项目？<span class="toggle" aria-hidden="true"></span></summary><p>在工作台新建企业项目，选择融资场景并上传已获授权的原始资料，即可开始梳理已有信息、资料缺失项和需要核实的线索。当前页面为首页交互预览，账号及分析服务尚未接入。</p></details>
         <details><summary>支持整理哪些类型的企业资料？<span class="toggle" aria-hidden="true"></span></summary><p>涵盖营业执照、股权结构、财务报表、纳税数据、银行流水、抵押物权属、上下游合同、项目材料、征信报告、对外负债及关联企业信息等常见尽调材料。</p></details>
@@ -24,7 +66,11 @@
         <details><summary>上传的企业资料会如何使用？<span class="toggle" aria-hidden="true"></span></summary><p>应在获得企业授权后提交资料，用于对应项目的整理与核查。具体数据留存、处理与删除规则，以正式上线时公布的隐私政策为准。当前首页预览不接收或上传企业资料。</p></details>
         <details><summary>多个企业项目如何避免混淆与漏项？<span class="toggle" aria-hidden="true"></span></summary><p>每个企业使用独立的项目工作区，集中管理原始文件、核查线索、企业解释与补件状态，便于项目切换、背景回溯和团队交接。</p></details>
         <details><summary>目前可以免费使用吗？<span class="toggle" aria-hidden="true"></span></summary><p>当前可体验首页交互预览。正式产品的免费试用范围、使用次数及开放时间，将以产品上线时的说明为准。</p></details>
-      </div></section>
-<section class="final-cta"><div class="cta-glow" aria-hidden="true"></div><div class="reveal"><span class="brand-icon large-logo"><img src="assets/logo.png" alt="BOKI AI"></span><h2>下一次对接，<br>从更清晰开始。</h2><p>把资料整理好，把依据串起来，把准备做扎实。</p><a class="button" href="login.html">开始企业预调</a><span class="preview-note">当前可体验演示工作台</span></div></section></main>
-<footer><div class="footer-brand"><a class="brand" href="#home">BOKI AI</a><span>整合企业信息，让对公尽调有据可查。</span></div><p>本平台仅作为对公融资居间人的信息整理与尽调辅助工具，不代表任何商业银行，不参与信贷审批，不发放资金，不提供担保，不代收贷款资金或替银行收费，亦不对融资结果作任何承诺。</p><div class="footer-links"><span>© 2026 BOKI AI</span><a href="login.html">登录工作台</a><button data-policy>隐私与使用说明</button><a href="#home">返回顶部</a></div></footer>
-<dialog id="detail-dialog" aria-labelledby="detail-title"><button class="close-dialog" aria-label="关闭">×</button><span class="eyebrow" id="detail-eyebrow"></span><h2 id="detail-title"></h2><div id="detail-content"></div><button class="dialog-done">继续浏览</button></dialog></body></html>
+      </div>
+    </section>
+    <section class="final-cta"><div class="reveal"><h2>让每一次银企对接<br>都建立在扎实的信息之上</h2><p>上传企业资料，理清经营全貌，提前发现待核实线索。让补件与对接更有准备，减少多轮返工和沟通。</p><button class="button light" data-dialog="start">开始</button></div></section>
+  </main>
+  <footer><p>本平台仅作为对公融资居间人的信息整理与尽调辅助工具，不代表任何商业银行，不参与信贷审批，不发放资金，不提供担保，不代收贷款资金或替银行收费，亦不对融资结果作任何承诺。</p></footer>
+  <dialog id="preview-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="关闭弹窗">×</button><span class="dialog-eyebrow">BOKI AI · 首页预览</span><h2 id="dialog-title"></h2><p id="dialog-copy"></p><button class="button dialog-done">继续浏览首页</button></dialog>
+</body>
+</html>
