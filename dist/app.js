@@ -83,6 +83,7 @@
     privacy: ['服务条款与隐私政策', '当前为首页预览，不接收企业资料、不创建账号。正式产品的数据处理、保存期限、删除机制和服务条款，将在开放使用前完整公布。']
   };
   document.querySelectorAll('[data-dialog]').forEach(button => button.addEventListener('click', () => {
+    if (button.dataset.dialog === 'login' || button.dataset.dialog === 'start') { location.href = 'login.html'; return; }
     const [title, body] = copy[button.dataset.dialog];
     document.querySelector('#dialog-title').textContent = title;
     document.querySelector('#dialog-copy').textContent = body;
